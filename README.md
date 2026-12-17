@@ -1,42 +1,113 @@
-![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
-
-
-<h1 align="center">Hi 👋, I'm Neelesh Chaturvedi</h1>
-<h3 align="center">A passionate developer from India and curious about the tech world</h3>
-
-<img align="right" alt="Coding" width="400" src="https://imgs.search.brave.com/w6Afg5fCX8h_wkW1FD2XLMOuKUOXVT9tN2hJWmhl6Rc/rs:fit:800:600:1/g:ce/aHR0cHM6Ly9jZG4u/ZHJpYmJibGUuY29t/L3VzZXJzLzExNjIw/Nzcvc2NyZWVuc2hv/dHMvMzg0ODkxNC9w/cm9ncmFtbWVyLmdp/Zg.gif">
-
-<!-- <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="dark" data-type="VERTICAL" data-vanity="neelesh-chaturvedi-031164234" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/neelesh-chaturvedi-031164234?trk=profile-badge">Neelesh chaturvedi</a></div> -->
-              
-<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=cra-zyprogrammer&label=Profile%20views&color=0e75b6&style=flat" alt="cra-zyprogrammer" /> </p> -->
-
-- 🔭 I’m currently working on **to-do list and time management android application**
-
-- 🌱 I’m currently learning **Database management and deployment**
-
-- 👯 I’m looking to collaborate on **Android Operating Schedule Management System**
-
-- 🤝 I’m looking for help with **An Android Based Mobile Application For Career Guidance**
-
-- 💬 Ask me about **Android development and web3**
-
-- 📫 How to reach me **neeleshchaturvedi233@gmail.com**
-
-- ⚡ Fun fact **Go to the ‘Google’ app in your app drawer Tap the button on the top left corner or simply swipe left Select settings Go to voice and open “Ok Google” detection Enable ‘From any screen’ and train your voice model**
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=01neelesh&show_icons=true&locale=en" alt="01neelesh" /></p>
-
-<h3 align="left">Connect with me:</h3>
-<a href="https://codepen.io/https://codepen.io/01neelesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/01neelesh" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/neelesh-chaturvedi-031164234/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="[https://www.linkedin.com/in/neelesh-chaturvedi-031164234/](https://in.linkedin.com/in/neelesh-chaturvedi-031164234)" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/01neelesh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/01neelesh/" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/neeleshchaturve1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="neeleshchaturve1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/01neelesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="01neelesh" height="30" width="40" /></a>
+<!-- NEELΞSH / ENGINEERING LAB -->
+<p align="center">
+  <img src="assets/neelesh-lab-banner.svg" alt="Neelesh Engineering Lab — Building beyond the blueprint" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://youknowneelesh.netlify.app/"><strong>PORTFOLIO</strong></a>
+  &nbsp; ◈ &nbsp;
+  <a href="https://www.linkedin.com/in/01neelesh/"><strong>LINKEDIN</strong></a>
+  &nbsp; ◈ &nbsp;
+  <a href="https://github.com/01neelesh?tab=repositories"><strong>REPOSITORIES</strong></a>
+</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" title="Canva" alt="Canva" width="40" height="40"/>&nbsp; </a> </p>
-    
-    
+<p align="center"><code>CURIOUS BY DEFAULT</code> &nbsp; <code>BUILD · BREAK · REBUILD</code> &nbsp; <code>INDIA</code></p>
+
+---
+
+## 00 / THE BUILDER
+
+I'm **Neelesh Chaturvedi** — a computer science graduate who enjoys taking an idea from a rough sketch to something people can actually use.
+
+My work moves across **Android development, AI-assisted systems, workflow automation, and the web**. I like practical problems: messy data, repetitive processes, clunky interfaces, and ideas that need a first working version.
+
+I don't claim to know everything in the stack. I learn by building, testing assumptions, reading what breaks, and improving the next iteration.
+
+> **BUILDING BEYOND THE BLUEPRINT.**  
+> Not just collecting technologies — putting them to work.
+
+## 01 / SELECTED BUILDS
+
+A few projects that represent the kind of problems I like working on.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 — Invoice Intelligence</h3>
+      <p><a href="https://github.com/01neelesh/invoice-bill-data-extractor"><strong>invoice-bill-data-extractor ↗</strong></a></p>
+      <p>AI-assisted invoice and bill extraction with a FastAPI backend, Gemini, structured validation, arithmetic checks, human-review flags, and CSV/Excel exports.</p>
+      <sub>PYTHON · FASTAPI · GEMINI · PYDANTIC</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 — Job Feed Auditor</h3>
+      <p><a href="https://github.com/01neelesh/Job-Feed-auditor-HIL"><strong>Job-Feed-auditor-HIL ↗</strong></a></p>
+      <p>A human-in-the-loop pipeline for normalising and validating job listings, detecting duplicates, classifying roles with Gemini, and routing uncertain records for review.</p>
+      <sub>PYTHON · GEMINI · PANDAS · PYTEST</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 — Derma Mitra</h3>
+      <p><a href="https://github.com/01neelesh/Derma-Mitra"><strong>Derma-Mitra ↗</strong></a></p>
+      <p>An Android prototype exploring skin-image based condition classification and specialist recommendations. A learning project, not a substitute for professional medical diagnosis.</p>
+      <sub>ANDROID · KOTLIN</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 — Exam Seating Suite</h3>
+      <p><a href="https://github.com/01neelesh/Seat-Chart-Generator-"><strong>Seat Chart Generator ↗</strong></a> · <a href="https://github.com/01neelesh/Exam-Seating-Arrangement-api"><strong>API ↗</strong></a> · <a href="https://github.com/01neelesh/Exam-Seating-Arrangement-"><strong>Java app ↗</strong></a></p>
+      <p>A multi-repository project exploring exam seating allocation, generated seat charts, and PDF output.</p>
+      <sub>JAVASCRIPT · JAVA · SPRING BOOT</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 — SimpleNotes</h3>
+      <p><a href="https://github.com/01neelesh/SimpleNotes"><strong>SimpleNotes ↗</strong></a></p>
+      <p>A dark, gesture-friendly note-taking concept with animated to-dos and a lightweight ledger feature.</p>
+      <sub>APPLICATION DEVELOPMENT · UI</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 — Portfolio / Digital Space</h3>
+      <p><a href="https://youknowneelesh.netlify.app/"><strong>Visit the portfolio ↗</strong></a> · <a href="https://github.com/01neelesh/youknowneelesh"><strong>Source ↗</strong></a></p>
+      <p>A personal website blending technology with cultural references, motion, 3D experiments, Hindi, and storytelling.</p>
+      <sub>JAVASCRIPT · REACT · THREE.JS</sub>
+    </td>
+  </tr>
+</table>
+
+## 02 / THE TOOLKIT
+
+Tools I've used across projects, prototypes, and experiments. Familiarity varies by tool and project.
+
+| Area | Working toolkit |
+|---|---|
+| **Mobile** | Android, Kotlin, Java, Jetpack Compose |
+| **AI & backend** | Python, Gemini API, FastAPI, Pydantic |
+| **Automation** | Human-in-the-loop workflows, n8n fundamentals |
+| **Web** | JavaScript, React, HTML, CSS |
+| **Java ecosystem** | Java, Spring Boot, Maven |
+| **Data & services** | Firebase, Firestore, MySQL, REST APIs |
+| **Workflow** | Git, GitHub, pytest |
+
+## 03 / OUTSIDE THE EDITOR
+
+Technology is one part of the work. I also spent a year with the **SBI Youth for India Fellowship**, working on a rural livelihood initiative around neem processing and a women-led enterprise concept called **Neemari**.
+
+That experience made me think beyond shipping code: understand the people involved, map the process, test what is feasible, document the learning, and make the next step clearer.
+
+## 04 / CURRENT OPERATING MODE
+
+- Building practical AI-assisted tools and automation workflows.
+- Strengthening software engineering fundamentals through projects.
+- Exploring the intersection of technology, useful products, and real-world problems.
+
+## 05 / FIND ME
+
+<p>
+  <a href="https://youknowneelesh.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/01neelesh/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:neeleshchaturvedi233@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/01neelesh">GitHub</a>
+</p>
+
+<p align="center"><sub>Still curious. Still shipping. Still improving.</sub></p>
