@@ -1,51 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Neelesh Engineering Lab</title>
-  <desc id="desc">A futuristic engineering lab interface with orbital rings, a glowing core, and the message Building beyond the blueprint.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080b18"/>
-      <stop offset=".55" stop-color="#11152a"/>
-      <stop offset="1" stop-color="#071b25"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6ee7f9"/>
-      <stop offset=".52" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#7cf7c5"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#6ee7f9" stop-opacity=".26"/>
-      <stop offset="1" stop-color="#6ee7f9" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#8ca3c7" stroke-opacity=".10" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.2" fill="#8ca3c7" fill-opacity=".25"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
-  <circle cx="930" cy="205" r="220" fill="url(#glow)"/>
-  <g fill="none" stroke="url(#accent)" opacity=".78">
-    <ellipse cx="930" cy="205" rx="205" ry="76" stroke-width="1.5" transform="rotate(-28 930 205)"/>
-    <ellipse cx="930" cy="205" rx="170" ry="115" stroke-width="1" transform="rotate(34 930 205)"/>
-    <circle cx="930" cy="205" r="112" stroke-dasharray="3 9" stroke-width="1.4"/>
-    <path d="M930 60V350M785 205H1075" stroke-opacity=".25" stroke-dasharray="4 8"/>
-  </g>
-  <circle cx="930" cy="205" r="54" fill="#0c1e2b" stroke="url(#accent)" stroke-width="2"/>
-  <circle cx="930" cy="205" r="35" fill="url(#glow)"/>
-  <path d="M911 205l13 13 27-30" fill="none" stroke="#8df7e0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#d9f5ff">
-    <circle cx="785" cy="148" r="3"/><circle cx="1082" cy="120" r="2.5"/><circle cx="1034" cy="306" r="3"/>
-    <circle cx="850" cy="329" r="2"/><circle cx="1090" cy="250" r="2"/>
-  </g>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="68" y="76" fill="#8be9f7" font-size="14" letter-spacing="4">NEELΞSH  /  ENGINEERING LAB</text>
-    <path d="M68 98H560" stroke="url(#accent)" stroke-width="2"/>
-    <text x="66" y="178" fill="#f4f7ff" font-size="54" font-weight="700" letter-spacing="-2">BUILDING BEYOND</text>
-    <text x="66" y="238" fill="#f4f7ff" font-size="54" font-weight="700" letter-spacing="-2">THE BLUEPRINT.</text>
-    <text x="70" y="290" fill="#b7c6dc" font-size="17">Ideas → experiments → working products.</text>
-    <text x="70" y="326" fill="#7e91ad" font-size="13" letter-spacing="2">ANDROID  /  AI SYSTEMS  /  AUTOMATION  /  WEB</text>
-    <text x="70" y="378" fill="#668099" font-size="11" letter-spacing="2">FIELD NOTES FROM A BUILDER WHO LIKES THE HARD PROBLEMS</text>
-    <text x="1110" y="386" fill="#8be9f7" font-size="12" text-anchor="end">LAB // 001</text>
-  </g>
-  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#8be9f7" stroke-opacity=".22"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="t d">
+<title id="t">NEELΞSH — Signal from the Build Frontier</title>
+<desc id="d">A high-energy sci-fi engineering interface: a luminous portal, orbital rings, a holographic city grid, glitch typography, and technical readouts.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050711"/><stop offset=".48" stop-color="#10112a"/><stop offset="1" stop-color="#071c25"/></linearGradient>
+ <linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#65f6df"/><stop offset=".48" stop-color="#9b7cff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+ <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#9df8ff"/><stop offset=".5" stop-color="#7168a8"/><stop offset=".72" stop-color="#f8d9ff"/><stop offset="1" stop-color="#70f5db"/></linearGradient>
+ <radialGradient id="portal"><stop stop-color="#f7a7ff" stop-opacity=".9"/><stop offset=".22" stop-color="#8c6dff" stop-opacity=".55"/><stop offset=".62" stop-color="#44e9dc" stop-opacity=".16"/><stop offset="1" stop-color="#44e9dc" stop-opacity="0"/></radialGradient>
+ <pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a8c4e8" stroke-opacity=".09"/><circle cx="0" cy="0" r="1.5" fill="#a8c4e8" fill-opacity=".25"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="25"/></filter>
+ <clipPath id="clip"><rect x="0" y="0" width="1600" height="560" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1600" height="560" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#mesh)"/>
+<circle cx="1200" cy="265" r="330" fill="url(#portal)"/>
+<g opacity=".55" stroke="url(#hot)" fill="none">
+ <ellipse cx="1205" cy="260" rx="330" ry="112" stroke-width="2" transform="rotate(-24 1205 260)"/>
+ <ellipse cx="1205" cy="260" rx="270" ry="165" stroke-width="1.5" transform="rotate(43 1205 260)"/>
+ <ellipse cx="1205" cy="260" rx="190" ry="230" stroke-width="1" transform="rotate(12 1205 260)"/>
+ <circle cx="1205" cy="260" r="145" stroke-dasharray="2 10" stroke-width="2"/>
+</g>
+<g filter="url(#glow)">
+ <path d="M1095 360V170Q1095 75 1205 75Q1315 75 1315 170V360" fill="none" stroke="#73f4e6" stroke-width="5" opacity=".85"/>
+ <path d="M1120 360V178Q1120 100 1205 100Q1290 100 1290 178V360" fill="none" stroke="#c58cff" stroke-width="2"/>
+ <path d="M1142 360V188Q1142 124 1205 124Q1268 124 1268 188V360" fill="none" stroke="#ff6be1" stroke-width="1.5" opacity=".8"/>
+</g>
+<path d="M930 420L1080 330 1130 355 1205 270 1280 340 1340 300 1500 420Z" fill="#0b2633" stroke="#59e8d9" stroke-opacity=".35"/>
+<path d="M930 420L1080 330 1130 355 1205 270 1280 340 1340 300 1500 420" fill="none" stroke="#63e8e0" stroke-opacity=".65"/>
+<g stroke="#4de9df" stroke-opacity=".24" fill="none">
+ <path d="M930 440H1510M970 460H1470M1020 480H1420M1080 500H1360"/>
+ <path d="M1000 420L1090 540M1080 390L1150 540M1180 360L1205 540M1280 370L1260 540M1370 390L1310 540M1450 410L1360 540"/>
+</g>
+<g fill="#c9faff" filter="url(#glow)"><circle cx="1030" cy="185" r="3"/><circle cx="1400" cy="120" r="2"/><circle cx="1470" cy="280" r="3"/><circle cx="980" cy="300" r="2"/><circle cx="1340" cy="70" r="2"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+ <text x="78" y="76" fill="#78f6e6" font-size="15" letter-spacing="5">FIELD TRANSMISSION  /  01—NEELΞSH</text>
+ <path d="M78 98H760" stroke="url(#hot)" stroke-width="2"/>
+ <text x="72" y="220" fill="url(#chrome)" font-size="102" font-weight="900" letter-spacing="-8">BUILD</text>
+ <text x="72" y="320" fill="#f4f2ff" font-size="90" font-weight="900" letter-spacing="-6">THE</text>
+ <text x="72" y="420" fill="url(#hot)" font-size="104" font-weight="900" letter-spacing="-8">IMPOSSIBLE.</text>
+ <text x="80" y="470" fill="#c1c9e5" font-size="18" letter-spacing="2">ANDROID  /  AI SYSTEMS  /  AUTOMATION  /  WEB</text>
+ <text x="80" y="515" fill="#71819f" font-size="12" letter-spacing="3">IDEAS ARE CHEAP. PROTOTYPES ARE PROOF. ITERATION IS THE ENGINE.</text>
+ <text x="1510" y="72" fill="#79f6e6" font-size="12" text-anchor="end" letter-spacing="2">STATUS: ALWAYS EXPERIMENTING</text>
+ <text x="1510" y="98" fill="#8792b5" font-size="10" text-anchor="end">COORDINATES: UNKNOWN / POTENTIAL: HIGH</text>
+</g>
+<g stroke="#ff5bd6" stroke-width="2" opacity=".65"><path d="M60 150H230M60 157H170M1440 440H1540M1480 447H1540"/></g>
+<g fill="#79f6e6" opacity=".8"><rect x="750" y="132" width="7" height="7"/><rect x="790" y="132" width="7" height="7"/><rect x="830" y="132" width="7" height="7"/></g>
+<rect x="1" y="1" width="1598" height="558" rx="27" fill="none" stroke="url(#hot)" stroke-opacity=".55" stroke-width="2"/>
+</g></svg>
