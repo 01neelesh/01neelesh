@@ -23,8 +23,8 @@ My work moves across **Android development, AI-assisted systems, workflow automa
 
 I don't claim to know everything in the stack. I learn by building, testing assumptions, reading what breaks, and improving the next iteration.
 
-> **BUILDING BEYOND THE BLUEPRINT.**  
-> Not just collecting technologies — putting them to work.
+> **BUILD THE IMPOSSIBLE.**  
+> Ideas are cheap. Prototypes are proof. Iteration is the engine.
 
 ## 01 / SELECTED BUILDS
 
