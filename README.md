@@ -23,8 +23,8 @@ My work moves across **Android development, AI-assisted systems, workflow automa
 
 I don't claim to know everything in the stack. I learn by building, testing assumptions, reading what breaks, and improving the next iteration.
 
-> **BUILD THE IMPOSSIBLE.**  
-> Ideas are cheap. Prototypes are proof. Iteration is the engine.
+> **MAKE IDEAS WORK.**  
+> Prototype. Test. Learn. Improve.
 
 ## 01 / SELECTED BUILDS
 
